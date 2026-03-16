@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love Calculator 💘</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Pacifico&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="container">
+        <!-- Floating Hearts Background -->
+        <div id="hearts-bg"></div>
+
+        <!-- Main Card -->
+        <main class="glass-card" id="main-content">
+            <!-- Love Calculator Screen -->
+            <div id="calculator-container" class="fade-in">
+                <h1 class="proposal-text">Love Calculator 💘</h1>
+                <p class="calc-subtext">Check your destiny with your crush! ✨</p>
+                <div class="input-group">
+                    <input type="text" id="user-name" placeholder="Your Name" class="glass-input">
+                    <input type="text" id="crush-name" placeholder="Their Name" class="glass-input">
+                </div>
+                <button id="calc-btn" class="glow-btn">Calculate Match ❤️</button>
+            </div>
+
+            <!-- Loading Screen (Hidden) -->
+            <div id="loading-container" class="hidden">
+                <div class="pulsing-heart">❤️</div>
+                <p class="loading-text">Analyzing heartbeats...</p>
+            </div>
+
+            <!-- Result Screen (Hidden) -->
+            <div id="result-container" class="hidden">
+                <h1 class="match-percent">99% Match!</h1>
+                <p id="result-message" class="calc-subtext">It's destiny! 😍</p>
+                <button onclick="location.reload()" class="glass-btn">Again? 🔄</button>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>Made with ❤️ by Chavaniya just for you</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
